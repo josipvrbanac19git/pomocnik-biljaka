@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Pomocnik biljaka")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+8c01091f3986fbd18a563e26ebfbe02734687842")]
 [assembly: System.Reflection.AssemblyProductAttribute("Pomocnik biljaka")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Pomocnik biljaka")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
